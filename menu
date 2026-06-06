@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu</title>
+</head>
+<body>
+
+<h1> Menu </h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Photo</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Choice</th>
+            </tr>
+        </thead>
+        <tbody>
+            <form action="/submitfood" method="post">
+            
+                <tr>
+                        <td>苹果</td>
+                        <td>
+                            <img src="/static/apple.jpg" alt="dishes" width="200">
+                        </td>
+                        <td> 属于蔷薇科苹果属的植物</td>
+                        <td>10</td>
+                        <td>
+                            <input type="radio" name="food" value=苹果 >
+                        </td>
+                </tr>
+            
+                <tr>
+                        <td>香蕉</td>
+                        <td>
+                            <img src="/static/banana.jpg" alt="dishes" width="200">
+                        </td>
+                        <td> 芭蕉科芭蕉属多年生草本植物</td>
+                        <td>20</td>
+                        <td>
+                            <input type="radio" name="food" value=香蕉 >
+                        </td>
+                </tr>
+            
+                <tr>
+                        <td>青椒肉丝</td>
+                        <td>
+                            <img src="/static/porkpeper.jpg" alt="dishes" width="200">
+                        </td>
+                        <td> 是‌肉丝嫩滑、青椒脆爽</td>
+                        <td>30</td>
+                        <td>
+                            <input type="radio" name="food" value=青椒肉丝 >
+                        </td>
+                </tr>
+            
+                <tr>
+                        <td>清蒸鱼</td>
+                        <td>
+                            <img src="/static/fish.jpg" alt="dishes" width="200">
+                        </td>
+                        <td> 肉质鲜嫩、汤清味醇</td>
+                        <td>40</td>
+                        <td>
+                            <input type="radio" name="food" value=清蒸鱼 >
+                        </td>
+                </tr>
+            
+                <tr>
+                        <td>烤鸭</td>
+                        <td>
+                            <img src="/static/duck.jpg" alt="dishes" width="200">
+                        </td>
+                        <td> 该菜品以色泽红艳，肉质细嫩，味道醇厚</td>
+                        <td>50</td>
+                        <td>
+                            <input type="radio" name="food" value=烤鸭 >
+                        </td>
+                </tr>
+            
+            <tr><input type="submit"  value="Order it"></tr>
+            </form>
+        </tbody>
+    </table>
+
+</body>
+</html>

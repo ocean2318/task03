@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Orders</title>
+</head>
+<body>
+<h1>Orders List</h1>
+ <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Custmer</th>
+                <th>Dish Name</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <form action="/orders" method="post">
+            
+                <tr>
+                    <td>2026-06-03 20:31:36      </td>
+                    <td>Alice       </td>
+                    <td>香蕉       </td>
+                    <td>
+                        
+                            <div> Has Done </div>
+                        
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>2026-06-03 20:31:44      </td>
+                    <td>Alice       </td>
+                    <td>青椒肉丝       </td>
+                    <td>
+                        
+                            <button type="submit" name="orderid" value=2 > Done </button>
+                        
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>2026-06-03 20:31:55      </td>
+                    <td>Alice       </td>
+                    <td>烤鸭       </td>
+                    <td>
+                        
+                            <button type="submit" name="orderid" value=3 > Done </button>
+                        
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>2026-06-06 12:41:23      </td>
+                    <td>Alice       </td>
+                    <td>None       </td>
+                    <td>
+                        
+                            <button type="submit" name="orderid" value=4 > Done </button>
+                        
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td>2026-06-06 12:59:47      </td>
+                    <td>Alice       </td>
+                    <td>None       </td>
+                    <td>
+                        
+                            <button type="submit" name="orderid" value=5 > Done </button>
+                        
+                    </td>
+                </tr>
+            
+            </form>
+        </tbody>
+    </table>
+
+</body>
+</html>
